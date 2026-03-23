@@ -1,0 +1,159 @@
+/* ===== Theme Variables ===== */
+:root {
+  --uikit-color-primary: #4f46e5;
+  --uikit-color-primary-hover: #4338ca;
+  --uikit-color-secondary: #06b6d4;
+  --uikit-color-secondary-hover: #0891b2;
+  --uikit-color-background: #0f172a;
+  --uikit-color-surface: #1e293b;
+  --uikit-color-surface-hover: #334155;
+  --uikit-color-text: #f8fafc;
+  --uikit-color-text-muted: #94a3b8;
+  --uikit-color-accent: #f97316;
+  --uikit-color-border: #334155;
+  --uikit-color-success: #22c55e;
+  --uikit-color-danger: #ef4444;
+  --uikit-radius: 12px;
+  --uikit-radius-sm: 8px;
+  --uikit-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -2px rgba(0, 0, 0, 0.2);
+  --uikit-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -4px rgba(0, 0, 0, 0.3);
+  --uikit-transition: 150ms ease;
+}
+
+/* ===== Base Reset ===== */
+.uikit-theme {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--uikit-color-text);
+  line-height: 1.5;
+}
+
+/* ===== Button ===== */
+.uikit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--uikit-radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--uikit-transition);
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.uikit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.uikit-button--primary {
+  background: var(--uikit-color-primary);
+  color: #fff;
+}
+.uikit-button--primary:hover:not(:disabled) {
+  background: var(--uikit-color-primary-hover);
+}
+
+.uikit-button--secondary {
+  background: var(--uikit-color-surface);
+  color: var(--uikit-color-text);
+  border: 1px solid var(--uikit-color-border);
+}
+.uikit-button--secondary:hover:not(:disabled) {
+  background: var(--uikit-color-surface-hover);
+}
+
+.uikit-button--ghost {
+  background: transparent;
+  color: var(--uikit-color-text-muted);
+}
+.uikit-button--ghost:hover:not(:disabled) {
+  background: var(--uikit-color-surface);
+  color: var(--uikit-color-text);
+}
+
+/* ===== Card ===== */
+.uikit-card {
+  background: var(--uikit-color-surface);
+  border: 1px solid var(--uikit-color-border);
+  border-radius: var(--uikit-radius);
+  box-shadow: var(--uikit-shadow);
+  padding: 20px;
+  transition: all var(--uikit-transition);
+}
+
+.uikit-card--interactive {
+  cursor: pointer;
+}
+.uikit-card--interactive:hover {
+  box-shadow: var(--uikit-shadow-lg);
+  border-color: var(--uikit-color-primary);
+  transform: translateY(-2px);
+}
+
+/* ===== Badge ===== */
+.uikit-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.uikit-badge--react {
+  background: rgba(6, 182, 212, 0.15);
+  color: var(--uikit-color-secondary);
+}
+.uikit-badge--architecture {
+  background: rgba(249, 115, 22, 0.15);
+  color: var(--uikit-color-accent);
+}
+.uikit-badge--devops {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--uikit-color-success);
+}
+.uikit-badge--default {
+  background: rgba(148, 163, 184, 0.15);
+  color: var(--uikit-color-text-muted);
+}
+
+/* ===== Avatar ===== */
+.uikit-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--uikit-color-primary), var(--uikit-color-secondary));
+  color: #fff;
+  font-weight: 700;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.uikit-avatar--sm {
+  width: 32px;
+  height: 32px;
+  font-size: 12px;
+}
+.uikit-avatar--md {
+  width: 48px;
+  height: 48px;
+  font-size: 16px;
+}
+.uikit-avatar--lg {
+  width: 80px;
+  height: 80px;
+  font-size: 28px;
+}
+
+.uikit-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

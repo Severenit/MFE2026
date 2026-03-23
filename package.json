@@ -1,0 +1,12 @@
+{
+  "name": "mfe-conference-demo",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm run build:ui-kit && pnpm -r --parallel dev",
+    "build": "pnpm run build:ui-kit && pnpm -r --parallel --filter !@mfe-demo/ui-kit build",
+    "build:ui-kit": "pnpm --filter @mfe-demo/ui-kit build"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}

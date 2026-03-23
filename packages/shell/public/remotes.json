@@ -1,0 +1,5 @@
+{
+  "remotes": {
+    "schedule": "http://localhost:3001/mf-manifest.json"
+  }
+}
